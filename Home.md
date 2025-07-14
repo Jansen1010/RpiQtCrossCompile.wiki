@@ -72,7 +72,7 @@ Then update the Raspberry Pi Debian:
 ```
 sudo apt update
 sudo apt upgrade -y
-reboot
+sudo reboot
 ```
 After boot up, login Raspberry Pi with Ubuntu PC by terminal<br>
 Install library for Qt:
@@ -154,7 +154,7 @@ mkdir embedded/qt5.15.17RPiBs64EGLFS
 # working directory
 mkdir embedded/tools
 # toolchain directory
-tar xf ~/Downloads/cross-gcc-12.2.0-pi_64.tar.gz -C ~/embedded/tools/
+tar xf ~/Downloads/cross-gcc-10.2.0-pi_64.tar.gz -C ~/embedded/tools/
 # extract toolchange
 tar xf ~/Downloads/qt-everywhere-opensource-src-5.15.17.tar.xz -C ~/embedded/qt5.15.17RPiBs64EGLFS/
 # extract Qt 5 source
